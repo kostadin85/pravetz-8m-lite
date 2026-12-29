@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "pravetz")(type "KiCad")(uri "${KIPRJMOD}/pravetz.pretty")(options "")(descr ""))
+)

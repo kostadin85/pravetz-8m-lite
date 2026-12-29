@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.vvp
+6_simulacia/sim/video.txt
+~$*
+*-backups/
+fp-info-cache
+*.kicad_prl
+
+# само за локално ползване
+8М_origin/
