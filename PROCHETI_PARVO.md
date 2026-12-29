@@ -8,7 +8,7 @@
 | 2_platka | Чертеж на платката в PDF |
 | 3_kicad | Проектът за KiCad 7 или по-нов. Отвори pravetz8m-revD.kicad_pro |
 | 4_gerber | ZIP за производителя на платки. Качва се както е |
-| 5_firmware | Образи за U58 (диагностика) и U59 (два знакови генератора), изходен код, make_eprom.py за оригиналния ROM |
+| 5_firmware | Образи за U58 (диагностика) и U59 (знаков генератор), изходен код, make_eprom.py за оригиналния ROM |
 | 6_simulacia | Симулация на ниво чипове с Icarus Verilog |
 | 7_porachka | Списък за поръчка (Excel) и BOM.csv |
 
@@ -30,5 +30,6 @@ run_original.bat прави същото с оригиналния ROM. Тряб
 
 ## Източници
 - Логика: Apple II+ KiCad capture, BitPreserve (CC BY 4.0).
-- Особености на 8М: чертеж на Свилен Хинев, biblio.sandacite.com/items/show/79.
+- Особености на 8М: чертеж на Свилен Хинев, https://biblio.sandacite.com/items/79/pravets-8m.
+- Лицензи и автори: CREDITS.md.
 - Модел на 6502 (cpu.v, ALU.v): Arlet Ottens, свободен за ползване със запазено авторство.
