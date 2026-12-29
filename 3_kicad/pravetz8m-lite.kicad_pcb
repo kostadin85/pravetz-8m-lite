@@ -16004,7 +16004,7 @@
   (gr_text "50" (at 6.6 76.5) (layer "F.SilkS") (tstamp b45a7715-acad-4d6b-8439-bb6b8371ab91)
     (effects (font (size 1 1) (thickness 0.15)))
   )
-  (gr_text "Правец 8М  rev D" (at 113 184) (layer "F.SilkS") (tstamp b516b717-10e2-4e39-af35-9a2c7f06a3e3)
+  (gr_text "Правец 8М Lite v0.1" (at 113 184) (layer "F.SilkS") (tstamp b516b717-10e2-4e39-af35-9a2c7f06a3e3)
     (effects (font (size 2 2) (thickness 0.3)))
   )
   (gr_text "RESET" (at 90.9 4.5) (layer "F.SilkS") (tstamp bf71238e-0cb0-4a1c-9949-42142f25edce)

@@ -23,7 +23,7 @@
 |---|---|
 | 1_schema | Схемата в PDF и netlist (.net) за други симулатори |
 | 2_platka | Чертеж на платката в PDF |
-| 3_kicad | Проектът за KiCad 7 или по-нов. Отвори pravetz8m-revD.kicad_pro |
+| 3_kicad | Проектът за KiCad 7 или по-нов. Отвори pravetz8m-lite.kicad_pro |
 | 4_gerber | ZIP за производителя на платки. Качва се както е |
 | 5_firmware | Образи за U58 (диагностика) и U59 (знаков генератор), изходен код, make_eprom.py за оригиналния ROM |
 | 6_simulacia | Симулация на ниво чипове с Icarus Verilog |

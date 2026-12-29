@@ -1,15 +1,15 @@
 (export (version "E")
   (design
-    (source "/home/claude/p/pack/Pravetz_8M_revD_all/3_kicad/pravetz8m-revD.kicad_sch")
+    (source "/home/claude/p/pack/Pravetz_8M_Lite_v0.1_all/3_kicad/pravetz8m-lite.kicad_sch")
     (date "Tue Dec 29 14:19:34 2026")
     (tool "Eeschema 7.0.11+dfsg-1build4")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
-        (title "Правец 8М rev D: обзор")
+        (title "Правец 8М Lite v0.1: обзор")
         (company)
         (rev "D")
         (date "2026-12-23")
-        (source "pravetz8m-revD.kicad_sch")
+        (source "pravetz8m-lite.kicad_sch")
         (comment (number "1") (value ""))
         (comment (number "2") (value ""))
         (comment (number "3") (value ""))
@@ -2954,7 +2954,7 @@
         (pin (num "8") (name "NC") (type "passive")))))
   (libraries
     (library (logical "pravetz")
-      (uri "/home/claude/p/pack/Pravetz_8M_revD_all/3_kicad/pravetz.kicad_sym")))
+      (uri "/home/claude/p/pack/Pravetz_8M_Lite_v0.1_all/3_kicad/pravetz.kicad_sym")))
   (nets
     (net (code "1") (name "+5V")
       (node (ref "C1") (pin "1") (pinfunction "1") (pintype "passive"))

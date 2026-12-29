@@ -1,4 +1,4 @@
-"""Pravetz 8M rev D (512K SRAM, Saturn 128K banks, ATX, standard parts): single source of truth for the netlist.
+"""Pravetz 8M Lite v0.1 (512K SRAM, Saturn 128K banks, ATX, standard parts): single source of truth for the netlist.
 Base logic: Apple II+ Rev7 / Rev0 KiCad captures (BitPreserve, CC BY 4.0)."""
 C={}   # ref -> dict(type,val,pins{str:net},sheet)
 def chip(ref,typ,pins,sheet,val=None):
