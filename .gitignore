@@ -9,3 +9,7 @@ fp-info-cache
 
 # само за локално ползване
 8М_origin/
+# оригиналният ROM не се разпространява
+5_firmware/ROM8M.bin
+6_simulacia/sim/rom_orig.hex
+6_simulacia/sim/u58_orig.bin
