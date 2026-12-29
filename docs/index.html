@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pravetz 8M Lite v0.1 – 3D</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.1.0/dist/model-viewer.min.js" integrity="sha384-T4vc5AP9W2o3EVVQC6Is5mbKqFE2eysxg1XHwaZLquK0SjtY+4cLHoN3j1mK/MmB" crossorigin="anonymous"></script>
+<style>
+html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#1d1f24;color:#eee}
+body{display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 16px}
+h1{font-size:18px;margin:0}
+span{font-size:13px;color:#bbb}
+a{color:#8ab4f8}
+button{background:#33363d;color:#eee;border:1px solid #555;border-radius:6px;padding:6px 12px;cursor:pointer}
+model-viewer{flex:1;width:100%;background:linear-gradient(#c9c9e2,#6b6b84)}
+</style>
+</head>
+<body>
+<header>
+<h1>Pravetz 8M Lite v0.1</h1>
+<button data-orbit="0deg 0deg 70%">Отгоре</button>
+<button data-orbit="25deg 45deg 70%">Под ъгъл</button>
+<button data-orbit="0deg 180deg 70%">Отдолу</button>
+<span>Ляв бутон: въртене · десен бутон: местене · колелце: мащаб</span>
+<a href="https://github.com/kostadin85/pravetz-8m-lite">GitHub</a>
+</header>
+<model-viewer id="mv" src="board.glb" alt="3D модел на платката Pravetz 8M Lite v0.1"
+  camera-controls touch-action="none" camera-orbit="25deg 45deg 70%"
+  min-camera-orbit="auto 0deg 5%" max-camera-orbit="auto 180deg 200%"
+  min-field-of-view="5deg" environment-image="neutral" interaction-prompt="none">
+</model-viewer>
+<script>
+for (const b of document.querySelectorAll('button[data-orbit]'))
+  b.onclick = () => {
+    const mv = document.getElementById('mv');
+    mv.cameraTarget = 'auto auto auto';
+    mv.fieldOfView = 'auto';
+    mv.cameraOrbit = b.dataset.orbit;
+  };
+</script>
+</body>
+</html>
